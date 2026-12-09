@@ -1,15 +1,782 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>My Personal Website</title>
-    <style>
-        body { font-family: system-ui, sans-serif; max-width: 650px; margin: 40px auto; padding: 0 20px; line-height: 1.6; }
-    </style>
-</head>
-<body>
-    <h1>Hello, I'm [Your Name]</h1>
-    <p>Welcome to my personal website hosted on GitHub Pages.</p>
-</body>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sushil Acharya, PhD — Subsurface Technology &amp; Applied R&amp;D</title>
+    <meta
+      name="description"
+      content="Personal website and research portfolio of Sushil Acharya, PhD: applied geoscience, automated well-log depth alignment, machine learning, and scientific computing."
+    />
+    <meta
+      property="og:title"
+      content="Sushil Acharya, PhD — Subsurface Technology &amp; Applied R&amp;D"
+    />
+    <meta
+      property="og:description"
+      content="Applied geoscience researcher and technology developer in Trondheim, Norway. Automated LWD–wireline alignment, borehole analytics, and scientific computing."
+    />
+    <meta property="og:type" content="website" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700&family=IBM+Plex+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/src/styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <!-- Top Navigation Bar (3-Zone Contract) -->
+    <header class="site-header" id="top">
+      <div class="container header-inner">
+        <a href="#top" class="brand-wordmark">Sushil Acharya</a>
+
+        <nav class="primary-nav" aria-label="Primary navigation">
+          <a href="#about" class="nav-link">About</a>
+          <a href="#projects" class="nav-link">Projects</a>
+          <a href="#experience" class="nav-link">Experience</a>
+          <a href="#contact" class="nav-link">Contact</a>
+        </nav>
+
+        <div class="header-actions">
+          <a
+            href="/assets/aistudio/Sushil_CV_Subsurface_RnD_425b4489.pdf"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-primary btn-sm"
+          >
+            View CV
+          </a>
+          <button
+            type="button"
+            class="mobile-menu-toggle"
+            aria-expanded="false"
+            aria-controls="mobile-nav"
+            aria-label="Toggle navigation menu"
+          >
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+              <line x1="3" y1="7" x2="21" y2="7"></line>
+              <line x1="3" y1="12" x2="21" y2="12"></line>
+              <line x1="3" y1="17" x2="21" y2="17"></line>
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <nav id="mobile-nav" class="mobile-nav" aria-label="Mobile navigation" hidden>
+        <a href="#about" class="mobile-nav-link">About</a>
+        <a href="#projects" class="mobile-nav-link">Projects</a>
+        <a href="#experience" class="mobile-nav-link">Experience</a>
+        <a href="#contact" class="mobile-nav-link">Contact</a>
+        <a
+          href="/assets/aistudio/Sushil_CV_Subsurface_RnD_425b4489.pdf"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="mobile-nav-link mobile-nav-cv"
+        >
+          View CV (PDF)
+        </a>
+      </nav>
+    </header>
+
+    <main id="main-content">
+      <!-- Hero Intro Section -->
+      <section class="hero-section" aria-labelledby="hero-heading">
+        <div class="container">
+          <div class="hero-split">
+            <div class="hero-copy">
+              <p class="kicker">
+                <span>Subsurface Technology</span>
+                <span aria-hidden="true">&middot;</span>
+                <span>Applied R&amp;D</span>
+                <span aria-hidden="true">&middot;</span>
+                <span>Trondheim, Norway</span>
+              </p>
+
+              <h1 id="hero-heading" class="hero-title">
+                Applied Geoscience &amp; Machine Learning for Subsurface Systems
+              </h1>
+
+              <p class="hero-lead">
+                PhD researcher in Geosciences at NTNU and MSc in Data Science.
+                I build validated, containerised software and ML algorithms that
+                solve practical petrophysical and scientific computing problems
+                on real Norwegian Continental Shelf data.
+              </p>
+
+              <div class="hero-cta-row">
+                <a href="#projects" class="btn btn-primary">Explore Research Projects</a>
+                <a href="#contact" class="btn btn-secondary">Contact &amp; Links</a>
+              </div>
+            </div>
+
+            <!-- Interactive Well-Log Depth Alignment Visual -->
+            <div class="hero-visual-card">
+              <div class="visual-card-header">
+                <div>
+                  <p class="visual-title">Wellbore Depth-Alignment Benchmark</p>
+                  <p class="visual-subtitle">LWD vs. Wireline Reference &middot; 89 Unseen NCS Pairs</p>
+                </div>
+                <div class="segmented-control" role="group" aria-label="Alignment mode preview">
+                  <button
+                    type="button"
+                    class="segmented-btn"
+                    data-align-mode="unaligned"
+                    aria-pressed="false"
+                  >
+                    Unaligned
+                  </button>
+                  <button
+                    type="button"
+                    class="segmented-btn is-active"
+                    data-align-mode="aligned"
+                    aria-pressed="true"
+                  >
+                    CNN + DP
+                  </button>
+                </div>
+              </div>
+
+              <div class="svg-stage" aria-live="polite">
+                <svg
+                  id="well-log-svg"
+                  viewBox="0 0 520 260"
+                  role="img"
+                  aria-label="Interactive LWD and Wireline well-log correlation diagram"
+                >
+                  <defs>
+                    <pattern id="log-grid" width="40" height="40" patternUnits="userSpaceOnUse">
+                      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#E2E8F0" stroke-width="0.8" />
+                    </pattern>
+                  </defs>
+                  <rect x="44" y="16" width="456" height="204" fill="url(#log-grid)" rx="4" />
+                  <rect x="44" y="16" width="456" height="204" fill="none" stroke="#CBD5E1" stroke-width="1" rx="4" />
+
+                  <!-- Depth axis markers (meters) -->
+                  <g class="svg-axis-labels">
+                    <text x="36" y="34" text-anchor="end">2400 m</text>
+                    <text x="36" y="84" text-anchor="end">2425 m</text>
+                    <text x="36" y="134" text-anchor="end">2450 m</text>
+                    <text x="36" y="184" text-anchor="end">2475 m</text>
+                    <text x="36" y="216" text-anchor="end">2500 m</text>
+                  </g>
+
+                  <!-- Tie-line indicators (updated by JS) -->
+                  <g id="tie-lines" stroke="#94A3B8" stroke-width="1" stroke-dasharray="3 3" opacity="0.7"></g>
+
+                  <!-- Reference Wireline Curve -->
+                  <path
+                    id="wireline-curve"
+                    d="M 52 148 L 80 140 L 108 96 L 132 104 L 158 158 L 190 152 L 216 74 L 246 82 L 274 174 L 304 166 L 332 110 L 360 116 L 388 64 L 418 76 L 448 154 L 492 144"
+                    fill="none"
+                    stroke="#0F172A"
+                    stroke-width="2"
+                    stroke-linejoin="round"
+                    stroke-linecap="round"
+                  />
+
+                  <!-- LWD Curve (dynamically morphed via JS) -->
+                  <path
+                    id="lwd-curve"
+                    d="M 52 152 L 80 143 L 108 99 L 132 108 L 158 161 L 190 154 L 216 78 L 246 86 L 274 176 L 304 169 L 332 113 L 360 119 L 388 68 L 418 79 L 448 157 L 492 147"
+                    fill="none"
+                    stroke="#1D4ED8"
+                    stroke-width="2.2"
+                    stroke-linejoin="round"
+                    stroke-linecap="round"
+                  />
+
+                  <!-- Legend & Axis Footnote -->
+                  <g transform="translate(44, 240)">
+                    <line x1="0" y1="-4" x2="18" y2="-4" stroke="#0F172A" stroke-width="2" />
+                    <text x="24" y="0" class="svg-legend-text">Wireline Reference</text>
+                    <line x1="150" y1="-4" x2="168" y2="-4" stroke="#1D4ED8" stroke-width="2.2" />
+                    <text x="174" y="0" class="svg-legend-text">LWD Measurement</text>
+                    <text x="456" y="0" text-anchor="end" class="svg-legend-muted">Gamma Ray / Normalized Response</text>
+                  </g>
+                </svg>
+              </div>
+
+              <div class="visual-metrics-bar">
+                <div class="visual-metric">
+                  <span class="metric-label">Mean Correlation</span>
+                  <strong class="metric-value tabular-nums" id="hero-corr-val">r = 0.91</strong>
+                </div>
+                <div class="visual-metric">
+                  <span class="metric-label">Alignment Rate</span>
+                  <strong class="metric-value tabular-nums" id="hero-rate-val">88 / 89 pairs</strong>
+                </div>
+                <div class="visual-metric">
+                  <span class="metric-label">Avg. Runtime vs. DTW</span>
+                  <strong class="metric-value tabular-nums" id="hero-time-val">3.16 s (8.2&times;)</strong>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Full-Width Proof Metrics Row -->
+          <div class="proof-strip" aria-label="Selected quantitative highlights">
+            <div class="proof-item">
+              <p class="proof-number tabular-nums">0.35 &rarr; 0.91</p>
+              <p class="proof-desc">Mean correlation across 89 unseen Norwegian Continental Shelf well-log pairs</p>
+            </div>
+            <div class="proof-item">
+              <p class="proof-number tabular-nums">8.2&times; Faster</p>
+              <p class="proof-desc">Reduced runtime from 25.83 s to 3.16 s per log pair vs. Dynamic Time Warping</p>
+            </div>
+            <div class="proof-item">
+              <p class="proof-number tabular-nums">~7,000 Records</p>
+              <p class="proof-desc">Scanned hospital ECG traces digitized with a deterministic Python/OpenCV pipeline</p>
+            </div>
+            <div class="proof-item">
+              <p class="proof-number tabular-nums">Aker BP Handover</p>
+              <p class="proof-desc">Delivered documented, Docker-packaged alignment code &amp; inspection web app</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- About Me Section -->
+      <section class="section section-surface" id="about" aria-labelledby="about-heading">
+        <div class="container">
+          <div class="section-header">
+            <p class="kicker">Profile &amp; Background</p>
+            <h2 id="about-heading" class="section-title">About Me</h2>
+          </div>
+
+          <div class="about-grid">
+            <div class="about-narrative">
+              <p>
+                I am an applied geoscience researcher and technology developer
+                with a PhD in Geosciences from NTNU (Oct 2022 – Aug 2026) and an
+                MSc in Applied Computer and Information Technology (Data Science)
+                from OsloMet. My work sits at the intersection of petrophysical
+                domain knowledge, machine learning, and reproducible scientific
+                software.
+              </p>
+              <p>
+                Within the NTNU BRU21 programme alongside industry partner
+                <strong>Aker BP</strong>, I designed and benchmarked four
+                automated LWD–wireline well-log depth-alignment approaches on
+                Norwegian Continental Shelf datasets. Beyond model accuracy, I
+                focus on geological plausibility, failure-case analysis, and
+                clean engineering handover—packaging validated workflows into
+                documented codebases, Docker containers, and interactive web
+                inspection tools.
+              </p>
+              <p>
+                Prior to my PhD, I built a deterministic OpenCV signal-extraction
+                pipeline for ~7,000 hospital ECG scans at OsloMet, taught
+                thermodynamics and fluid dynamics at the University of Stavanger,
+                and served six years as Head of the Physics Department in Nepal,
+                leading a team of 15 teachers.
+              </p>
+
+              <!-- Interactive Profile Switcher (Experience / Education / Stack) -->
+              <div class="profile-tabs-wrapper" id="experience">
+                <div class="profile-tablist" role="tablist" aria-label="Background details">
+                  <button
+                    type="button"
+                    role="tab"
+                    id="tab-experience"
+                    aria-controls="panel-experience"
+                    aria-selected="true"
+                    class="profile-tab is-active"
+                  >
+                    Experience
+                  </button>
+                  <button
+                    type="button"
+                    role="tab"
+                    id="tab-education"
+                    aria-controls="panel-education"
+                    aria-selected="false"
+                    class="profile-tab"
+                  >
+                    Education
+                  </button>
+                  <button
+                    type="button"
+                    role="tab"
+                    id="tab-skills"
+                    aria-controls="panel-skills"
+                    aria-selected="false"
+                    class="profile-tab"
+                  >
+                    Technical Stack
+                  </button>
+                </div>
+
+                <!-- Tab Panel 1: Experience -->
+                <div
+                  id="panel-experience"
+                  role="tabpanel"
+                  aria-labelledby="tab-experience"
+                  class="profile-panel"
+                >
+                  <ul class="timeline-list">
+                    <li class="timeline-item">
+                      <div class="timeline-meta tabular-nums">Oct 2022 – Aug 2026</div>
+                      <div class="timeline-body">
+                        <h3>PhD Researcher &middot; NTNU, Trondheim</h3>
+                        <p>
+                          Developed four automated LWD–wireline depth-alignment
+                          approaches combining deep learning, signal processing,
+                          change-point detection, and dynamic programming.
+                          Collaborated with Aker BP under NTNU BRU21, delivering
+                          documented Docker-packaged code and an inspection web app.
+                        </p>
+                      </div>
+                    </li>
+                    <li class="timeline-item">
+                      <div class="timeline-meta tabular-nums">Jun – Dec 2021</div>
+                      <div class="timeline-body">
+                        <h3>Research Assistant &middot; OsloMet / Hospital Collaboration</h3>
+                        <p>
+                          Built a Python/OpenCV pipeline converting ~7,000 scanned
+                          ECG records into structured signal data with trace
+                          extraction, calibration, and visual QC—selecting a
+                          transparent deterministic method when limited training
+                          data made ML unreliable.
+                        </p>
+                      </div>
+                    </li>
+                    <li class="timeline-item">
+                      <div class="timeline-meta tabular-nums">Aug – Dec 2017</div>
+                      <div class="timeline-body">
+                        <h3>Teaching Assistant &middot; University of Stavanger</h3>
+                        <p>
+                          Led tutorials and laboratory sessions in thermodynamics
+                          and fluid dynamics; assessed student coursework.
+                        </p>
+                      </div>
+                    </li>
+                    <li class="timeline-item">
+                      <div class="timeline-meta tabular-nums">2010 – 2016</div>
+                      <div class="timeline-body">
+                        <h3>Head of Physics Department &middot; Himalayan WhiteHouse International College</h3>
+                        <p>
+                          Led ~15 teachers in Nepal, coordinating teaching
+                          schedules, examination standards, and performance reviews.
+                        </p>
+                      </div>
+                    </li>
+                    <li class="timeline-item">
+                      <div class="timeline-meta tabular-nums">Feb 2017 – Sep 2022</div>
+                      <div class="timeline-body">
+                        <h3>Shift Manager &middot; Burger King Norway (Stavanger &amp; Oslo S)</h3>
+                        <p>
+                          Coordinated shift staffing, stock ordering, and daily
+                          operational routines alongside university studies;
+                          completed management and ServSafe food-safety training.
+                        </p>
+                      </div>
+                    </li>
+                  </ul>
+                </div>
+
+                <!-- Tab Panel 2: Education -->
+                <div
+                  id="panel-education"
+                  role="tabpanel"
+                  aria-labelledby="tab-education"
+                  class="profile-panel"
+                  hidden
+                >
+                  <ul class="timeline-list">
+                    <li class="timeline-item">
+                      <div class="timeline-meta tabular-nums">2022 – 2026</div>
+                      <div class="timeline-body">
+                        <h3>PhD in Geosciences &middot; NTNU, Norway</h3>
+                        <p>Thesis: <em>Dynamic Depth Alignment of Wellbore Measurements Using Machine Learning</em></p>
+                      </div>
+                    </li>
+                    <li class="timeline-item">
+                      <div class="timeline-meta tabular-nums">2020 – 2022</div>
+                      <div class="timeline-body">
+                        <h3>MSc in Applied Computer &amp; IT (Data Science) &middot; OsloMet</h3>
+                        <p>Thesis: <em>Simultaneous Localization and Mapping (SLAM) Using Sonar for Autonomous Underwater Vehicle</em></p>
+                      </div>
+                    </li>
+                    <li class="timeline-item">
+                      <div class="timeline-meta tabular-nums">2016 – 2018</div>
+                      <div class="timeline-body">
+                        <h3>MSc in Physics &amp; Mathematics &middot; University of Stavanger</h3>
+                        <p>Thesis: <em>Lithiation of Silicon Carbide</em></p>
+                      </div>
+                    </li>
+                    <li class="timeline-item">
+                      <div class="timeline-meta tabular-nums">2006 – 2009</div>
+                      <div class="timeline-body">
+                        <h3>BSc in Physics &middot; Tribhuvan University, Nepal</h3>
+                        <p>Specialization in Solid State Physics, Quantum Physics, Nuclear Physics, Electronics, and Optics.</p>
+                      </div>
+                    </li>
+                  </ul>
+                </div>
+
+                <!-- Tab Panel 3: Technical Stack -->
+                <div
+                  id="panel-skills"
+                  role="tabpanel"
+                  aria-labelledby="tab-skills"
+                  class="profile-panel"
+                  hidden
+                >
+                  <dl class="stack-list">
+                    <div class="stack-row">
+                      <dt>Subsurface &amp; Energy</dt>
+                      <dd>Well-log analysis &middot; LWD &amp; wireline measurements &middot; Depth alignment &middot; Petrophysics &middot; Geological data interpretation &middot; Techlog</dd>
+                    </div>
+                    <div class="stack-row">
+                      <dt>Applied R&amp;D</dt>
+                      <dd>Technical problem definition &middot; Algorithm development &middot; Experimental design &middot; Benchmarking &middot; Unseen-data validation &middot; Failure-case analysis &middot; Research documentation</dd>
+                    </div>
+                    <div class="stack-row">
+                      <dt>Computational Tools</dt>
+                      <dd>Python &middot; TensorFlow &middot; scikit-learn &middot; Pandas &middot; NumPy &middot; SciPy &middot; OpenCV &middot; Docker &middot; Git &middot; Linux &middot; ROS &middot; SQL &middot; R &middot; Quantum ESPRESSO</dd>
+                    </div>
+                  </dl>
+                </div>
+              </div>
+            </div>
+
+            <!-- Right Column: Structured At-a-Glance Facts -->
+            <aside class="about-facts" aria-label="Key researcher facts">
+              <h3 class="facts-heading">Researcher Snapshot</h3>
+              <dl class="facts-table">
+                <div class="fact-row">
+                  <dt>Based In</dt>
+                  <dd>Trondheim, Norway</dd>
+                </div>
+                <div class="fact-row">
+                  <dt>Core Focus</dt>
+                  <dd>Subsurface ML &amp; Scientific Software</dd>
+                </div>
+                <div class="fact-row">
+                  <dt>Industry Partner</dt>
+                  <dd>Aker BP (via NTNU BRU21)</dd>
+                </div>
+                <div class="fact-row">
+                  <dt>Languages</dt>
+                  <dd>English (Fluent) &middot; Norwegian (B1)</dd>
+                </div>
+                <div class="fact-row">
+                  <dt>Publications</dt>
+                  <dd>
+                    Peer-reviewed well-log ML papers (2025–2026) &middot;
+                    <a
+                      href="https://scholar.google.com/citations?user=IOTF1esAAAAJ&hl=en"
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="inline-link"
+                    >
+                      Google Scholar
+                    </a>
+                  </dd>
+                </div>
+                <div class="fact-row">
+                  <dt>Competitions</dt>
+                  <dd>SPE Europe Energy GeoHackathon (2024) &middot; PDDA ML Competitions</dd>
+                </div>
+                <div class="fact-row">
+                  <dt>Driving Licence</dt>
+                  <dd>Category B</dd>
+                </div>
+              </dl>
+            </aside>
+          </div>
+        </div>
+      </section>
+
+      <!-- 3 Project Cards Section -->
+      <section class="section" id="projects" aria-labelledby="projects-heading">
+        <div class="container">
+          <div class="section-header">
+            <p class="kicker">Selected Research &amp; Engineering</p>
+            <h2 id="projects-heading" class="section-title">Featured Projects</h2>
+          </div>
+
+          <div class="projects-grid">
+            <!-- Project Card 1 -->
+            <article class="project-card">
+              <div class="project-visual" aria-hidden="true">
+                <svg viewBox="0 0 360 150" class="project-svg">
+                  <rect width="360" height="150" fill="#F8FAFC" />
+                  <g stroke="#E2E8F0" stroke-width="1">
+                    <line x1="40" y1="20" x2="320" y2="20" />
+                    <line x1="40" y1="55" x2="320" y2="55" />
+                    <line x1="40" y1="90" x2="320" y2="90" />
+                    <line x1="40" y1="125" x2="320" y2="125" />
+                  </g>
+                  <!-- Correlation similarity matrix / DP warping path -->
+                  <path d="M 50 120 Q 120 110, 175 75 T 310 28" fill="none" stroke="#1D4ED8" stroke-width="2.5" />
+                  <path d="M 50 125 L 310 30" fill="none" stroke="#94A3B8" stroke-width="1.2" stroke-dasharray="4 4" />
+                  <circle cx="115" cy="100" r="3.5" fill="#1D4ED8" />
+                  <circle cx="175" cy="75" r="3.5" fill="#1D4ED8" />
+                  <circle cx="245" cy="48" r="3.5" fill="#1D4ED8" />
+                  <text x="44" y="142" class="svg-caption">Two-Stage CNN + Dynamic Programming Warping Path</text>
+                </svg>
+              </div>
+              <div class="project-content">
+                <p class="project-kicker">
+                  <span>PhD Research</span>
+                  <span aria-hidden="true">&middot;</span>
+                  <span>NTNU BRU21 &amp; Aker BP</span>
+                </p>
+                <h3 class="project-title">Automated Well-Log Depth Alignment</h3>
+                <p class="project-summary">
+                  Developed four automated methods for LWD–wireline depth
+                  alignment combining CNN graph correlation, attention-driven
+                  CNNs, unsupervised change-point detection, and
+                  boundary-controlled signal transforms on Norwegian Continental
+                  Shelf wells.
+                </p>
+                <p class="project-metric tabular-nums">
+                  r: 0.35 &rarr; 0.91 (88/89 unseen pairs) &middot; 3.16 s avg (8.2&times; faster than DTW)
+                </p>
+                <div class="project-actions">
+                  <button
+                    type="button"
+                    class="btn btn-outline btn-sm project-detail-btn"
+                    data-project-id="well-log-alignment"
+                  >
+                    Inspect Methodology
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <!-- Project Card 2 -->
+            <article class="project-card">
+              <div class="project-visual" aria-hidden="true">
+                <svg viewBox="0 0 360 150" class="project-svg">
+                  <rect width="360" height="150" fill="#F8FAFC" />
+                  <!-- Borehole unwrapped azimuth grid & sinusoidal fracture trace -->
+                  <rect x="44" y="18" width="272" height="104" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1" />
+                  <path d="M 44 68 C 100 32, 160 104, 216 68 C 254 44, 286 52, 316 68" fill="none" stroke="#1D4ED8" stroke-width="2.2" />
+                  <path d="M 44 96 C 105 70, 165 118, 220 92 C 260 74, 290 82, 316 96" fill="none" stroke="#64748B" stroke-width="1.5" stroke-dasharray="3 3" />
+                  <!-- Bounding box anomaly indicator -->
+                  <rect x="138" y="42" width="68" height="44" fill="rgba(29, 78, 216, 0.08)" stroke="#1D4ED8" stroke-width="1.2" />
+                  <text x="44" y="142" class="svg-caption">Borehole Fracture Trace &amp; PINN Property Estimation</text>
+                </svg>
+              </div>
+              <div class="project-content">
+                <p class="project-kicker">
+                  <span>Computer Vision &amp; PINNs</span>
+                  <span aria-hidden="true">&middot;</span>
+                  <span>Subsurface Analytics</span>
+                </p>
+                <h3 class="project-title">Borehole Image &amp; Well-Log Analytics</h3>
+                <p class="project-summary">
+                  Applied YOLO-based object detection and PCA-based anomaly
+                  detection to identify potential fractures and anomalies in
+                  borehole image logs, alongside physics-informed neural
+                  networks (PINNs) and explainable ML for missing-log prediction.
+                </p>
+                <p class="project-metric">
+                  YOLO detection &middot; PCA anomalies &middot; PINN petrophysics &middot; Uncertainty estimation
+                </p>
+                <div class="project-actions">
+                  <button
+                    type="button"
+                    class="btn btn-outline btn-sm project-detail-btn"
+                    data-project-id="borehole-analytics"
+                  >
+                    Inspect Methodology
+                  </button>
+                </div>
+              </div>
+            </article>
+
+            <!-- Project Card 3 -->
+            <article class="project-card">
+              <div class="project-visual" aria-hidden="true">
+                <svg viewBox="0 0 360 150" class="project-svg">
+                  <rect width="360" height="150" fill="#F8FAFC" />
+                  <!-- EKF SLAM trajectory + covariance ellipse & atomic lattice nodes -->
+                  <path d="M 48 112 C 90 105, 118 60, 168 62 C 218 64, 240 38, 298 44" fill="none" stroke="#0F172A" stroke-width="2" />
+                  <ellipse cx="168" cy="62" rx="22" ry="13" fill="rgba(29, 78, 216, 0.08)" stroke="#1D4ED8" stroke-width="1.2" />
+                  <ellipse cx="298" cy="44" rx="18" ry="11" fill="rgba(29, 78, 216, 0.08)" stroke="#1D4ED8" stroke-width="1.2" />
+                  <circle cx="105" cy="40" r="3" fill="#64748B" />
+                  <circle cx="220" cy="100" r="3" fill="#64748B" />
+                  <circle cx="268" cy="88" r="3" fill="#64748B" />
+                  <circle cx="168" cy="62" r="3.5" fill="#1D4ED8" />
+                  <circle cx="298" cy="44" r="3.5" fill="#1D4ED8" />
+                  <text x="44" y="142" class="svg-caption">EKF Sonar SLAM Trajectory &amp; 4H-SiC DFT Studies</text>
+                </svg>
+              </div>
+              <div class="project-content">
+                <p class="project-kicker">
+                  <span>MSc Research</span>
+                  <span aria-hidden="true">&middot;</span>
+                  <span>OsloMet &amp; UiS</span>
+                </p>
+                <h3 class="project-title">AUV Sonar SLAM &amp; 4H-SiC DFT Modelling</h3>
+                <p class="project-summary">
+                  Applied an Extended Kalman Filter (EKF) to sonar-based
+                  simultaneous localisation and mapping (SLAM) for autonomous
+                  underwater vehicles, and modelled lithium insertion in 4H-SiC
+                  via Density Functional Theory in Quantum ESPRESSO.
+                </p>
+                <p class="project-metric">
+                  EKF-SLAM state estimation &middot; DFT formation energy comparisons
+                </p>
+                <div class="project-actions">
+                  <button
+                    type="button"
+                    class="btn btn-outline btn-sm project-detail-btn"
+                    data-project-id="masters-research"
+                  >
+                    Inspect Methodology
+                  </button>
+                </div>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Contact Links Footer -->
+    <footer class="site-footer" id="contact">
+      <div class="container">
+        <div class="footer-grid">
+          <div class="footer-intro">
+            <p class="kicker">Get in Touch</p>
+            <h2 class="footer-title">Contact &amp; Profiles</h2>
+            <p class="footer-text">
+              Open to industry roles developing practical subsurface technology,
+              applied machine learning workflows, and scientific data-driven tools.
+            </p>
+          </div>
+
+          <div class="footer-contact-details">
+            <div class="contact-row">
+              <span class="contact-label">Email</span>
+              <div class="contact-value-group">
+                <a href="mailto:sushilacharya.geo@outlook.com" class="contact-link">
+                  sushilacharya.geo@outlook.com
+                </a>
+                <button
+                  type="button"
+                  id="copy-email-btn"
+                  class="btn-text-action"
+                  aria-label="Copy email address"
+                >
+                  Copy
+                </button>
+              </div>
+            </div>
+            <div class="contact-row">
+              <span class="contact-label">Phone</span>
+              <a href="tel:+4796693637" class="contact-link tabular-nums">+47 966 93 637</a>
+            </div>
+            <div class="contact-row">
+              <span class="contact-label">Location</span>
+              <span class="contact-static">Trondheim, Norway</span>
+            </div>
+          </div>
+
+          <nav class="footer-links-col" aria-label="External academic and developer profiles">
+            <span class="contact-label">Links</span>
+            <ul class="external-links-list">
+              <li>
+                <a
+                  href="https://www.linkedin.com/in/sushil-acharya-6945577a/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="external-link"
+                >
+                  <span>LinkedIn</span>
+                  <span aria-hidden="true">&nearr;</span>
+                </a>
+              </li>
+              <li>
+                <a
+                  href="https://github.com/Sushil-Acharya"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="external-link"
+                >
+                  <span>GitHub</span>
+                  <span aria-hidden="true">&nearr;</span>
+                </a>
+              </li>
+              <li>
+                <a
+                  href="https://scholar.google.com/citations?user=IOTF1esAAAAJ&hl=en"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="external-link"
+                >
+                  <span>Google Scholar</span>
+                  <span aria-hidden="true">&nearr;</span>
+                </a>
+              </li>
+              <li>
+                <a
+                  href="/assets/aistudio/Sushil_CV_Subsurface_RnD_425b4489.pdf"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="external-link"
+                >
+                  <span>Curriculum Vitae (PDF)</span>
+                  <span aria-hidden="true">&nearr;</span>
+                </a>
+              </li>
+            </ul>
+          </nav>
+        </div>
+
+        <div class="footer-bottom">
+          <p>&copy; <span id="current-year">2026</span> Sushil Acharya, PhD. Trondheim, Norway.</p>
+          <p class="footer-note">References available on request.</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Project Details Modal -->
+    <div
+      id="project-modal"
+      class="modal-backdrop"
+      role="dialog"
+      aria-modal="true"
+      aria-labelledby="modal-title"
+      hidden
+    >
+      <div class="modal-dialog">
+        <div class="modal-header">
+          <div>
+            <p class="kicker" id="modal-kicker"></p>
+            <h3 id="modal-title" class="modal-title"></h3>
+          </div>
+          <button
+            type="button"
+            id="modal-close-btn"
+            class="modal-close"
+            aria-label="Close project details"
+          >
+            &times;
+          </button>
+        </div>
+        <div class="modal-body">
+          <p id="modal-overview" class="modal-overview"></p>
+          <div class="modal-section">
+            <h4>Technical Contributions &amp; Validation</h4>
+            <ul id="modal-highlights" class="modal-list"></ul>
+          </div>
+          <div class="modal-section">
+            <h4>Methods &amp; Tools</h4>
+            <p id="modal-tools" class="modal-tools"></p>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script type="module" src="/src/main.js"></script>
+  </body>
 </html>
