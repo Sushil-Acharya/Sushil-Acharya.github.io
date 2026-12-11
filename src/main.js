@@ -317,6 +317,299 @@ function initYear() {
   }
 }
 
+const CV_KNOWLEDGE_BASE = [
+  {
+    id: 'overview',
+    phrases: ['who is sushil', 'tell me about sushil', 'about him', 'about you', 'introduce', 'profile', 'summary', 'looking for', 'seeking', 'role', 'hire', 'job'],
+    keywords: ['sushil', 'acharya', 'who', 'bio', 'overview', 'background', 'career', 'industry', 'role', 'hire', 'job', 'seeking', 'available', 'availability'],
+    answer:
+      'Sushil Acharya, PhD is an applied geoscience researcher and technology developer based in Trondheim, Norway. He holds a PhD in Geosciences from NTNU (Oct 2022–Aug 2026) and an MSc in Data Science from OsloMet, combining petrophysical domain knowledge with machine learning, scientific computing, and systematic technical validation. He is seeking an industry role developing practical subsurface technology and data-driven tools.'
+  },
+  {
+    id: 'phd-alignment',
+    phrases: ['well log', 'well-log', 'depth alignment', 'dynamic time warping', 'change point', 'change-point', 'norwegian continental shelf'],
+    keywords: ['phd', 'ntnu', 'lwd', 'wireline', 'alignment', 'depth', 'cnn', 'dtw', 'correlation', '0.91', '0.35', '89', '88', '3.16', '25.83', 'warping', 'benchmark', 'wellbore'],
+    answer:
+      'During his PhD at NTNU (Oct 2022–Aug 2026), Sushil developed four automated LWD–wireline well-log depth-alignment methods using deep learning, signal processing, change-point detection, and dynamic programming on Norwegian Continental Shelf well data. His two-stage CNN and dynamic-programming method increased mean correlation from 0.35 to 0.91 on 89 unseen log pairs (88/89 successful alignments) and reduced average runtime from 25.83s to 3.16s per pair (8.2x faster than DTW).'
+  },
+  {
+    id: 'akerbp',
+    phrases: ['aker bp', 'bru21', 'docker image', 'web application', 'industry partner'],
+    keywords: ['aker', 'bp', 'akerbp', 'bru21', 'docker', 'container', 'containerised', 'handover', 'production', 'webapp'],
+    answer:
+      'Within the NTNU BRU21 programme with industry partner Aker BP, Sushil presented his findings to Aker BP’s data science team and delivered documented, Docker-packaged code plus an interactive web application allowing users to run the alignment methods and inspect results (industry workflow integration is in progress, not yet confirmed as production use).'
+  },
+  {
+    id: 'borehole',
+    phrases: ['borehole image', 'missing log', 'missing-log', 'physics informed', 'physics-informed', 'anomaly detection', 'object detection'],
+    keywords: ['borehole', 'yolo', 'pca', 'pinn', 'fracture', 'fractures', 'anomaly', 'anomalies', 'explainable', 'uncertainty', 'petrophysics', 'petrophysical'],
+    answer:
+      'In borehole image and well-log analytics, Sushil applied YOLO-based object detection and PCA-based anomaly detection to identify potential fractures and anomalies in borehole image logs. He also used a physics-informed neural network (PINN) to estimate petrophysical properties and investigated explainable machine learning for missing-log prediction and uncertainty assessment.'
+  },
+  {
+    id: 'ecg',
+    phrases: ['ecg records', 'trace extraction', 'research assistant', 'hospital research'],
+    keywords: ['ecg', '7000', '7,000', 'hospital', 'opencv', 'clinical', 'scanned', 'deterministic', 'trace', 'calibration'],
+    answer:
+      'As a Research Assistant in an OsloMet / hospital research collaboration (Jun–Dec 2021), Sushil built a Python/OpenCV pipeline that converted approximately 7,000 scanned ECG records into structured signal data, including trace extraction, calibration, and visual quality checks. He selected a transparent deterministic approach when limited training data made machine learning unreliable.'
+  },
+  {
+    id: 'masters-research',
+    phrases: ['sonar slam', 'kalman filter', 'autonomous underwater', 'silicon carbide', 'quantum espresso', 'density functional theory', 'lithium insertion'],
+    keywords: ['slam', 'ekf', 'kalman', 'sonar', 'auv', 'underwater', 'dft', 'espresso', 'quantum', 'lithiation', 'lithium', '4h-sic', 'sic', 'carbide', 'formation'],
+    answer:
+      'Across his two Master’s research projects, Sushil applied an Extended Kalman Filter (EKF) to sonar-based Simultaneous Localisation and Mapping (SLAM) for autonomous underwater vehicles at OsloMet, and modelled lithium insertion into silicon carbide (4H-SiC) using Density Functional Theory (DFT) in Quantum ESPRESSO at the University of Stavanger.'
+  },
+  {
+    id: 'education',
+    phrases: ['education background', 'degrees', 'where did he study', 'university', 'universities', 'thesis', 'bachelor', 'master'],
+    keywords: ['education', 'degree', 'degrees', 'msc', 'bsc', 'phd', 'thesis', 'ntnu', 'oslomet', 'stavanger', 'uis', 'tribhuvan', 'nepal', 'physics', 'study'],
+    answer:
+      'Sushil holds four university degrees: (1) PhD in Geosciences, NTNU (2022–2026) — Dynamic Depth Alignment of Wellbore Measurements Using Machine Learning; (2) MSc in Applied Computer & IT (Data Science), OsloMet (2020–2022) — Sonar SLAM for AUVs; (3) MSc in Physics & Mathematics, University of Stavanger (2016–2018) — Lithiation of Silicon Carbide; and (4) BSc in Physics, Tribhuvan University, Nepal (2006–2009).'
+  },
+  {
+    id: 'experience',
+    phrases: ['work experience', 'career history', 'teaching assistant', 'head of department', 'shift manager', 'burger king'],
+    keywords: ['experience', 'work', 'worked', 'teaching', 'teacher', 'teachers', 'head', 'department', 'whitehouse', 'himalayan', 'manager', 'servsafe', 'thermodynamics', 'fluid'],
+    answer:
+      'Sushil’s experience spans PhD Researcher at NTNU (2022–2026), Research Assistant at OsloMet (2021), Teaching Assistant in thermodynamics and fluid dynamics at the University of Stavanger (2017), Head of Department of Physics leading ~15 teachers at Himalayan WhiteHouse International College in Nepal (2010–2016), and Shift Manager at Burger King Norway (2017–2022).'
+  },
+  {
+    id: 'skills',
+    phrases: ['technical skills', 'tech stack', 'programming languages', 'computational tools', 'what tools'],
+    keywords: ['skills', 'skill', 'stack', 'tools', 'python', 'tensorflow', 'scikit-learn', 'sklearn', 'pandas', 'numpy', 'scipy', 'opencv', 'docker', 'git', 'linux', 'ros', 'sql', 'r', 'techlog', 'programming', 'coding'],
+    answer:
+      'His competencies cover Subsurface & Energy (well-log analysis, LWD & wireline measurements, depth alignment, petrophysics, geological data interpretation, Techlog), Applied R&D (experimental design, benchmarking, unseen-data validation, failure-case analysis), and Computational Tools (Python, TensorFlow, scikit-learn, Pandas, NumPy, SciPy, OpenCV, Docker, Git, Linux, ROS, SQL, R, Quantum ESPRESSO).'
+  },
+  {
+    id: 'publications',
+    phrases: ['google scholar', 'peer reviewed', 'peer-reviewed', 'geohackathon', 'ml competitions'],
+    keywords: ['publication', 'publications', 'paper', 'papers', 'scholar', 'article', 'articles', 'publish', 'published', 'conference', 'hackathon', 'geohackathon', 'spe', 'pdda', 'competition', 'competitions'],
+    answer:
+      'Sushil has peer-reviewed publications on machine-learning-based well-log alignment (2025–2026) and presented at technical conferences. He also participated in the SPE Europe Energy GeoHackathon (2024) and PDDA machine learning competitions.',
+    links: [
+      {
+        label: 'Google Scholar Profile',
+        href: 'https://scholar.google.com/citations?user=IOTF1esAAAAJ&hl=en',
+        external: true
+      }
+    ]
+  },
+  {
+    id: 'location-languages',
+    phrases: ['where does he live', 'what languages', 'speak norwegian', 'driving licence', 'driver license'],
+    keywords: ['location', 'where', 'trondheim', 'norway', 'language', 'languages', 'english', 'norwegian', 'norsk', 'fluent', 'b1', 'driving', 'licence', 'license'],
+    answer:
+      'Sushil is based in Trondheim, Norway. He is fluent in English, speaks Norwegian at B1 level, and holds a Category B driving licence.'
+  },
+  {
+    id: 'contact',
+    phrases: ['how to contact', 'contact details', 'reach him', 'download cv', 'view cv', 'email address', 'phone number'],
+    keywords: ['contact', 'email', 'mail', 'phone', 'call', 'linkedin', 'github', 'cv', 'resume', 'pdf', 'reach', 'links'],
+    answer:
+      'You can reach Sushil at sushilacharya.geo@outlook.com or +47 966 93 637 (Trondheim, Norway). You can also inspect his code, publications, and full CV directly below:',
+    links: [
+      { label: 'Email Sushil', href: 'mailto:sushilacharya.geo@outlook.com', external: false },
+      { label: 'LinkedIn', href: 'https://www.linkedin.com/in/sushil-acharya-6945577a/', external: true },
+      { label: 'GitHub', href: 'https://github.com/Sushil-Acharya', external: true },
+      { label: 'Google Scholar', href: 'https://scholar.google.com/citations?user=IOTF1esAAAAJ&hl=en', external: true },
+      { label: 'View CV (PDF)', href: './assets/aistudio/Sushil_CV_Subsurface_RnD_425b4489.pdf', external: true }
+    ]
+  }
+];
+
+function findCvAnswer(rawQuery) {
+  const normalized = rawQuery.toLowerCase().trim();
+  if (!normalized) {
+    return {
+      text: 'Please type a question about Sushil’s research, skills, education, or contact details.',
+      links: []
+    };
+  }
+
+  if (/^(hi|hello|hey|hei|greetings|good morning|good afternoon)\b/.test(normalized)) {
+    return {
+      text: 'Hello! I can answer questions about Sushil Acharya based on his CV—including his NTNU PhD on well-log alignment, Aker BP collaboration, OsloMet ECG project, technical stack, education, and contact info. What would you like to know?',
+      links: []
+    };
+  }
+
+  const tokens = normalized
+    .replace(/[^a-z0-9.+/-]+/g, ' ')
+    .split(/\s+/)
+    .filter(Boolean);
+
+  const scored = CV_KNOWLEDGE_BASE.map((entry) => {
+    let score = 0;
+
+    entry.phrases.forEach((phrase) => {
+      if (normalized.includes(phrase)) {
+        score += 4;
+      }
+    });
+
+    entry.keywords.forEach((kw) => {
+      if (tokens.includes(kw)) {
+        score += 2;
+      } else if (
+        kw.length >= 4 &&
+        tokens.some((tok) => tok.length >= 4 && (tok.startsWith(kw) || kw.startsWith(tok)))
+      ) {
+        score += 1;
+      }
+    });
+
+    return { entry, score };
+  })
+    .filter((item) => item.score >= 2)
+    .sort((a, b) => b.score - a.score);
+
+  if (!scored.length) {
+    return {
+      text: 'I can only answer questions grounded in Sushil’s CV. Try asking about his PhD well-log alignment work, Aker BP collaboration, borehole analytics, the 7,000-ECG OpenCV pipeline, his degrees, technical skills, or how to contact him.',
+      links: [
+        { label: 'View CV (PDF)', href: './assets/aistudio/Sushil_CV_Subsurface_RnD_425b4489.pdf', external: true }
+      ]
+    };
+  }
+
+  const topMatches = [scored[0]];
+  if (scored.length > 1 && scored[1].score >= 3 && scored[1].score >= scored[0].score * 0.6) {
+    topMatches.push(scored[1]);
+  }
+
+  const combinedText = topMatches.map((m) => m.entry.answer).join('\n\n');
+  const combinedLinks = [];
+  const seenHrefs = new Set();
+
+  topMatches.forEach((m) => {
+    if (Array.isArray(m.entry.links)) {
+      m.entry.links.forEach((lnk) => {
+        if (!seenHrefs.has(lnk.href)) {
+          seenHrefs.add(lnk.href);
+          combinedLinks.push(lnk);
+        }
+      });
+    }
+  });
+
+  return { text: combinedText, links: combinedLinks };
+}
+
+function initChatbot() {
+  const launcher = document.getElementById('chatbot-launcher');
+  const panel = document.getElementById('chatbot-panel');
+  const closeBtn = document.getElementById('chatbot-close-btn');
+  const clearBtn = document.getElementById('chatbot-clear-btn');
+  const messagesEl = document.getElementById('chatbot-messages');
+  const form = document.getElementById('chatbot-form');
+  const input = document.getElementById('chatbot-input');
+  const suggestionBtns = document.querySelectorAll('[data-chat-prompt]');
+
+  if (!launcher || !panel || !closeBtn || !clearBtn || !messagesEl || !form || !input) {
+    return;
+  }
+
+  const WELCOME_MESSAGE =
+    'Hi! Ask me anything from Sushil Acharya’s CV—his PhD research, Aker BP collaboration, technical stack, OsloMet ECG pipeline, education, or contact links.';
+
+  function appendMessage(role, text, links = []) {
+    const bubble = document.createElement('div');
+    bubble.className = `chat-msg ${role === 'user' ? 'chat-msg--user' : 'chat-msg--bot'}`;
+
+    const paragraphs = text.split('\n\n');
+    paragraphs.forEach((para, idx) => {
+      const p = document.createElement('p');
+      p.textContent = para;
+      if (idx > 0) p.style.marginTop = '8px';
+      bubble.appendChild(p);
+    });
+
+    if (links.length) {
+      const linksRow = document.createElement('div');
+      linksRow.className = 'chat-msg-links';
+      links.forEach((lnk) => {
+        const a = document.createElement('a');
+        a.className = 'chat-msg-link';
+        a.href = lnk.href;
+        a.textContent = lnk.label;
+        if (lnk.external) {
+          a.target = '_blank';
+          a.rel = 'noopener noreferrer';
+        }
+        linksRow.appendChild(a);
+      });
+      bubble.appendChild(linksRow);
+    }
+
+    messagesEl.appendChild(bubble);
+    messagesEl.scrollTop = messagesEl.scrollHeight;
+  }
+
+  function resetConversation() {
+    while (messagesEl.firstChild) {
+      messagesEl.removeChild(messagesEl.firstChild);
+    }
+    appendMessage('bot', WELCOME_MESSAGE);
+  }
+
+  function setOpen(open) {
+    panel.hidden = !open;
+    launcher.setAttribute('aria-expanded', String(open));
+    if (open) {
+      input.focus();
+    } else {
+      launcher.focus();
+    }
+  }
+
+  function handleUserQuery(question) {
+    const trimmed = question.trim();
+    if (!trimmed) return;
+    appendMessage('user', trimmed);
+    const reply = findCvAnswer(trimmed);
+    appendMessage('bot', reply.text, reply.links);
+  }
+
+  resetConversation();
+
+  launcher.addEventListener('click', () => {
+    setOpen(panel.hidden);
+  });
+
+  closeBtn.addEventListener('click', () => {
+    setOpen(false);
+  });
+
+  clearBtn.addEventListener('click', () => {
+    resetConversation();
+    input.focus();
+  });
+
+  form.addEventListener('submit', (event) => {
+    event.preventDefault();
+    if (!(input instanceof HTMLInputElement)) return;
+    handleUserQuery(input.value);
+    input.value = '';
+  });
+
+  suggestionBtns.forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const prompt = btn.getAttribute('data-chat-prompt');
+      if (prompt) {
+        if (panel.hidden) setOpen(true);
+        handleUserQuery(prompt);
+      }
+    });
+  });
+
+  document.addEventListener('keydown', (event) => {
+    if (event.key === 'Escape' && !panel.hidden) {
+      setOpen(false);
+    }
+  });
+}
+
 document.addEventListener('DOMContentLoaded', () => {
   initMobileMenu();
   initHeroWellLogToggle();
@@ -325,4 +618,5 @@ document.addEventListener('DOMContentLoaded', () => {
   initCopyEmail();
   initActiveNavOnScroll();
   initYear();
+  initChatbot();
 });
