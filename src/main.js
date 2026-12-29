@@ -40,35 +40,6 @@ const PROJECT_DETAILS = {
   }
 };
 
-const WELL_LOG_STATES = {
-  aligned: {
-    lwdPath:
-      'M 52 152 L 80 143 L 108 99 L 132 108 L 158 161 L 190 154 L 216 78 L 246 86 L 274 176 L 304 169 L 332 113 L 360 119 L 388 68 L 418 79 L 448 157 L 492 147',
-    tiePoints: [
-      [108, 96, 108, 99],
-      [216, 74, 216, 78],
-      [274, 174, 274, 176],
-      [388, 64, 388, 68]
-    ],
-    corr: 'r = 0.91',
-    rate: '88 / 89 pairs',
-    time: '3.16 s (8.2×)'
-  },
-  unaligned: {
-    lwdPath:
-      'M 52 150 L 92 144 L 134 102 L 160 112 L 190 162 L 222 156 L 254 78 L 284 86 L 316 174 L 348 166 L 378 112 L 404 118 L 434 68 L 460 78 L 484 152 L 498 148',
-    tiePoints: [
-      [108, 96, 134, 102],
-      [216, 74, 254, 78],
-      [274, 174, 316, 174],
-      [388, 64, 434, 68]
-    ],
-    corr: 'r = 0.35',
-    rate: 'Raw Depth Shift',
-    time: '25.83 s (DTW)'
-  }
-};
-
 function initMobileMenu() {
   const toggleBtn = document.querySelector('.mobile-menu-toggle');
   const mobileNav = document.getElementById('mobile-nav');
@@ -89,41 +60,16 @@ function initMobileMenu() {
 }
 
 function initHeroWellLogToggle() {
-  const buttons = document.querySelectorAll('[data-align-mode]');
-  const lwdCurve = document.getElementById('lwd-curve');
-  const tieLinesGroup = document.getElementById('tie-lines');
-  const corrEl = document.getElementById('hero-corr-val');
-  const rateEl = document.getElementById('hero-rate-val');
-  const timeEl = document.getElementById('hero-time-val');
-
-  if (!buttons.length || !lwdCurve || !tieLinesGroup || !corrEl || !rateEl || !timeEl) {
+  const buttons = document.querySelectorAll('[data-align-view]');
+  const stage = document.getElementById('alignment-stage');
+  if (!buttons.length || !stage) {
     return;
   }
 
-  function renderMode(modeKey) {
-    const state = WELL_LOG_STATES[modeKey];
-    if (!state) return;
-
-    lwdCurve.setAttribute('d', state.lwdPath);
-    corrEl.textContent = state.corr;
-    rateEl.textContent = state.rate;
-    timeEl.textContent = state.time;
-
-    while (tieLinesGroup.firstChild) {
-      tieLinesGroup.removeChild(tieLinesGroup.firstChild);
-    }
-
-    state.tiePoints.forEach(([x1, y1, x2, y2]) => {
-      const line = document.createElementNS('http://www.w3.org/2000/svg', 'line');
-      line.setAttribute('x1', String(x1));
-      line.setAttribute('y1', String(y1));
-      line.setAttribute('x2', String(x2));
-      line.setAttribute('y2', String(y2));
-      tieLinesGroup.appendChild(line);
-    });
-
+  function renderView(viewKey) {
+    stage.setAttribute('data-view', viewKey);
     buttons.forEach((btn) => {
-      const isCurrent = btn.getAttribute('data-align-mode') === modeKey;
+      const isCurrent = btn.getAttribute('data-align-view') === viewKey;
       btn.classList.toggle('is-active', isCurrent);
       btn.setAttribute('aria-pressed', String(isCurrent));
     });
@@ -131,12 +77,12 @@ function initHeroWellLogToggle() {
 
   buttons.forEach((btn) => {
     btn.addEventListener('click', () => {
-      const modeKey = btn.getAttribute('data-align-mode');
-      if (modeKey) renderMode(modeKey);
+      const viewKey = btn.getAttribute('data-align-view');
+      if (viewKey) renderView(viewKey);
     });
   });
 
-  renderMode('aligned');
+  renderView('compare');
 }
 
 function initProfileTabs() {
