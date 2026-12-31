@@ -479,13 +479,13 @@ button {
 .alignment-stage {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 16px;
+  gap: 8px;
   align-items: start;
   justify-items: center;
   background: var(--bg-surface);
   border: 1px solid var(--border-hairline);
   border-radius: var(--radius-md);
-  padding: 14px;
+  padding: 10px 8px;
 }
 
 .alignment-stage[data-view='before'] {
@@ -510,20 +510,20 @@ button {
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 8px;
+  gap: 6px;
 }
 
 .alignment-img {
-  width: auto;
+  width: 100%;
   max-width: 100%;
-  height: 360px;
+  height: 470px;
   object-fit: contain;
   display: block;
 }
 
 .alignment-stage[data-view='before'] .alignment-img,
 .alignment-stage[data-view='after'] .alignment-img {
-  height: 410px;
+  height: 510px;
 }
 
 .alignment-caption {
@@ -559,7 +559,7 @@ button {
 
 .metric-value {
   font-family: var(--font-mono);
-  font-size: 0.9375rem;
+  font-size: 0.85rem;
   font-weight: 500;
   color: var(--text-primary);
 }
@@ -1394,12 +1394,12 @@ button {
   }
 
   .alignment-img {
-    height: 290px;
+    height: 350px;
   }
 
   .alignment-stage[data-view='before'] .alignment-img,
   .alignment-stage[data-view='after'] .alignment-img {
-    height: 360px;
+    height: 420px;
   }
 
   .visual-metrics-bar {
@@ -1408,7 +1408,7 @@ button {
   }
 
   .visual-metrics-bar--two {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+    grid-template-columns: 1fr;
   }
 
   .timeline-item {

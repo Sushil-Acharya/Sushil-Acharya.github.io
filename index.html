@@ -24,7 +24,7 @@
       href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700&family=IBM+Plex+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="./src/styles.css?v=5" />
+    <link rel="stylesheet" href="./src/styles.css?v=6" />
   </head>
   <body>
     <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -167,11 +167,11 @@
               <div class="alignment-stage" id="alignment-stage" data-view="compare" aria-live="polite">
                 <figure class="alignment-figure" id="figure-before">
                   <img
-                    src="./assets/aistudio/Before_alignment_38b52f84.png"
-                    alt="Original unaligned gamma ray well logs showing depth shift with correlation rho equals 0.4858"
+                    src="./assets/aistudio/Before_alignment_38b52f84.png_bce8865d.png"
+                    alt="Well logs before alignment showing correlation 0.67 and MAE 0.0473 across depth 1510 to 1545 meters"
                     class="alignment-img"
-                    width="657"
-                    height="1432"
+                    width="396"
+                    height="847"
                     referrerpolicy="no-referrer"
                   />
                   <figcaption class="alignment-caption">Before alignment</figcaption>
@@ -179,11 +179,11 @@
 
                 <figure class="alignment-figure" id="figure-after">
                   <img
-                    src="./assets/aistudio/After_alignment_1285ff8b.png"
-                    alt="DTW aligned gamma ray well logs showing matched depth curves with correlation rho equals 0.9928"
+                    src="./assets/aistudio/After_alignment_1285ff8b.png_95b0adfb.png"
+                    alt="Well logs after alignment showing correlation 0.99 and MAE 0.0086 across depth 1510 to 1545 meters"
                     class="alignment-img"
-                    width="688"
-                    height="1432"
+                    width="374"
+                    height="847"
                     referrerpolicy="no-referrer"
                   />
                   <figcaption class="alignment-caption">After alignment</figcaption>
@@ -192,12 +192,12 @@
 
               <div class="visual-metrics-bar visual-metrics-bar--two">
                 <div class="visual-metric">
-                  <span class="metric-label">Original Logs</span>
-                  <strong class="metric-value tabular-nums">&rho; = 0.4858</strong>
+                  <span class="metric-label">Before Alignment</span>
+                  <strong class="metric-value tabular-nums">Corr: 0.67 &middot; MAE: 0.0473</strong>
                 </div>
                 <div class="visual-metric">
-                  <span class="metric-label">DTW Aligned Logs</span>
-                  <strong class="metric-value tabular-nums">&rho; = 0.9928</strong>
+                  <span class="metric-label">After Alignment</span>
+                  <strong class="metric-value tabular-nums">Corr: 0.99 &middot; MAE: 0.0086</strong>
                 </div>
               </div>
             </div>
@@ -827,6 +827,6 @@
       </section>
     </div>
 
-    <script type="module" src="./src/main.js?v=5"></script>
+    <script type="module" src="./src/main.js?v=6"></script>
   </body>
 </html>
