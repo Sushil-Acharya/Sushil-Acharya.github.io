@@ -24,7 +24,7 @@
       href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700&family=IBM+Plex+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="./src/styles.css?v=6" />
+    <link rel="stylesheet" href="./src/styles.css?v=7" />
   </head>
   <body>
     <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -88,6 +88,10 @@
         <div class="container">
           <div class="hero-split">
             <div class="hero-copy">
+              <h1 id="hero-heading" class="hero-title">
+                Applied Geoscience &amp; Machine Learning for Subsurface Systems
+              </h1>
+
               <div class="hero-profile">
                 <div class="hero-portrait-frame">
                   <img
@@ -109,10 +113,6 @@
                   <p class="hero-location">Trondheim, Norway</p>
                 </div>
               </div>
-
-              <!-- <h1 id="hero-heading" class="hero-title">
-                Applied Geoscience &amp; Machine Learning for Subsurface Systems
-              </h1> -->
 
               <p class="hero-lead">
                 Applied geoscience researcher and technology developer with a PhD
@@ -217,28 +217,74 @@
             <div class="about-narrative">
               <p>
                 I am an applied geoscience researcher and technology developer
-                with a PhD in Geosciences from NTNU (Oct 2022 – Aug 2026) and an
-                MSc in Applied Computer and Information Technology (Data Science)
-                from OsloMet. My work sits at the intersection of petrophysical
-                domain knowledge, machine learning, and reproducible scientific
-                software.
+                with a PhD in Engineering (Geosciences) from the Norwegian
+                University of Science and Technology (NTNU), an MSc in Applied
+                Computer and Information Technology (Data Science) from OsloMet,
+                and an MSc in Mathematics and Physics from the University of
+                Stavanger. My interdisciplinary background combines physical
+                sciences, geoscience, computational methods, machine learning
+                and scientific software development.
               </p>
               <p>
-                Within the NTNU BRU21 programme alongside industry partner
-                <strong>Aker BP</strong>, I designed and benchmarked four
-                automated LWD–wireline well-log depth-alignment approaches on
-                Norwegian Continental Shelf datasets. Beyond model accuracy, I
-                focus on geological plausibility, failure-case analysis, and
-                clean engineering handover—packaging validated workflows into
-                documented codebases, Docker containers, and interactive web
-                inspection tools.
+                During my doctoral research at NTNU, conducted through the BRU21
+                programme in collaboration with Aker BP, I developed and
+                benchmarked four automated machine learning approaches for
+                aligning logging-while-drilling (LWD) and wireline well-log
+                measurements using Norwegian Continental Shelf datasets. My work
+                covered the complete development process, from data preparation
+                and algorithm development to benchmarking, validation and
+                software delivery. The developed methods achieved 98.9%
+                successful alignment across 89 previously unseen log pairs, with
+                the best-performing approach being 8.2 times faster than
+                conventional Dynamic Time Warping. I also delivered documented
+                Python code and Docker-based solutions to Aker BP and developed
+                an interactive web application for inspecting results. My
+                related publications explore a range of approaches, including
+                supervised and unsupervised learning, Siamese neural networks,
+                attention-driven CNNs, graph-based correlation, change-point
+                detection, spline-based optimization and semi-automated
+                bed-boundary detection. I have also contributed a critical
+                review and comparative evaluation of classical and
+                machine-learning-based well-log alignment methods.
               </p>
               <p>
-                Prior to my PhD, I built a deterministic OpenCV signal-extraction
-                pipeline for ~7,000 hospital ECG scans at OsloMet, taught
-                thermodynamics and fluid dynamics at the University of Stavanger,
-                and served six years as Head of the Physics Department in Nepal,
-                leading a team of 15 teachers.
+                My broader research experience spans petrophysical modelling,
+                explainable machine learning, uncertainty analysis, computer
+                vision and automated image processing. I have investigated
+                machine learning approaches for predicting missing compressional
+                sonic logs using conventional well-log measurements, comparing
+                regression, dimensionality-reduction and deep learning methods.
+                This work incorporated SHAP-based explainability and
+                confidence-interval analysis to assess feature importance and
+                prediction reliability. I have also developed a hybrid framework
+                combining YOLO-based deep learning for fracture identification
+                in borehole resistivity images with PCA-based anomaly detection
+                in conventional petrophysical logs. My research interests also
+                extend to carbon capture, utilisation and storage (CCUS),
+                including temporal analysis of CO<sub>2</sub> storage behaviour
+                in the Illinois Basin–Decatur Project.
+              </p>
+              <p>
+                Beyond geoscience, I developed an automated OpenCV-based
+                image-processing pipeline at OsloMet to digitise approximately
+                7,000 scanned hospital ECG records into calibrated signals,
+                working in collaboration with medical professionals.
+              </p>
+              <p>
+                Alongside my research experience, I worked as a teaching
+                assistant in thermodynamics and fluid dynamics at the University
+                of Stavanger, supporting students with assignments and
+                conducting weekly assignment-help sessions. Earlier, I spent
+                six years teaching physics to higher-secondary students in
+                Nepal, where I also served as Head of the Physics Department,
+                coordinating a team of approximately 15 teachers.
+              </p>
+              <p>
+                I am interested in research and development, petrophysics,
+                geophysics, subsurface data analysis, applied machine learning
+                and industrial software development, particularly where
+                scientific understanding and computational methods can be
+                translated into reliable, practical solutions.
               </p>
 
               <!-- Interactive Profile Switcher (Experience / Education / Stack) -->
@@ -403,7 +449,7 @@
                     </div>
                     <div class="stack-row">
                       <dt>Computational Tools</dt>
-                      <dd>Python &middot; TensorFlow &middot; scikit-learn &middot; Pandas &middot; NumPy &middot; SciPy &middot; OpenCV &middot; Docker &middot; Git &middot; Linux &middot; ROS &middot; SQL &middot; R &middot; Quantum ESPRESSO</dd>
+                      <dd>Python &middot; TensorFlow &middot; scikit-learn &middot; Pandas &middot; NumPy &middot; SciPy &middot; OpenCV &middot; Docker &middot; Git &middot; Linux &middot; ROS &middot; SQL &middot; R &middot; HTML &middot; CSS &middot; Quantum ESPRESSO</dd>
                     </div>
                   </dl>
                 </div>
@@ -827,6 +873,6 @@
       </section>
     </div>
 
-    <script type="module" src="./src/main.js?v=6"></script>
+    <script type="module" src="./src/main.js?v=7"></script>
   </body>
 </html>

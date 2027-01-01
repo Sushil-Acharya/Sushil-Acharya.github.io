@@ -323,9 +323,9 @@ const CV_KNOWLEDGE_BASE = [
   {
     id: 'skills',
     phrases: ['technical skills', 'tech stack', 'programming languages', 'computational tools', 'what tools'],
-    keywords: ['skills', 'skill', 'stack', 'tools', 'python', 'tensorflow', 'scikit-learn', 'sklearn', 'pandas', 'numpy', 'scipy', 'opencv', 'docker', 'git', 'linux', 'ros', 'sql', 'r', 'techlog', 'programming', 'coding'],
+    keywords: ['skills', 'skill', 'stack', 'tools', 'python', 'tensorflow', 'scikit-learn', 'sklearn', 'pandas', 'numpy', 'scipy', 'opencv', 'docker', 'git', 'linux', 'ros', 'sql', 'r', 'html', 'css', 'techlog', 'programming', 'coding'],
     answer:
-      'His competencies cover Subsurface & Energy (well-log analysis, LWD & wireline measurements, depth alignment, petrophysics, geological data interpretation, Techlog), Applied R&D (experimental design, benchmarking, unseen-data validation, failure-case analysis), and Computational Tools (Python, TensorFlow, scikit-learn, Pandas, NumPy, SciPy, OpenCV, Docker, Git, Linux, ROS, SQL, R, Quantum ESPRESSO).'
+      'His competencies cover Subsurface & Energy (well-log analysis, LWD & wireline measurements, depth alignment, petrophysics, geological data interpretation, Techlog), Applied R&D (experimental design, benchmarking, unseen-data validation, failure-case analysis), and Computational Tools (Python, TensorFlow, scikit-learn, Pandas, NumPy, SciPy, OpenCV, Docker, Git, Linux, ROS, SQL, R, HTML, CSS, Quantum ESPRESSO).'
   },
   {
     id: 'publications',
