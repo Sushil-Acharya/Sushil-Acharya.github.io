@@ -24,7 +24,7 @@
       href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;700&family=IBM+Plex+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="./src/styles.css?v=7" />
+    <link rel="stylesheet" href="./src/styles.css?v=8" />
   </head>
   <body>
     <a class="skip-link" href="#main-content">Skip to main content</a>
@@ -37,7 +37,7 @@
         <nav class="primary-nav" aria-label="Primary navigation">
           <a href="#about" class="nav-link">About</a>
           <a href="#projects" class="nav-link">Projects</a>
-          <a href="#experience" class="nav-link">Experience</a>
+          <a href="#publications" class="nav-link">Publications</a>
           <a href="#contact" class="nav-link">Contact</a>
         </nav>
 
@@ -69,7 +69,7 @@
       <nav id="mobile-nav" class="mobile-nav" aria-label="Mobile navigation" hidden>
         <a href="#about" class="mobile-nav-link">About</a>
         <a href="#projects" class="mobile-nav-link">Projects</a>
-        <a href="#experience" class="mobile-nav-link">Experience</a>
+        <a href="#publications" class="mobile-nav-link">Publications</a>
         <a href="#contact" class="mobile-nav-link">Contact</a>
         <a
           href="./assets/aistudio/Sushil_CV_Subsurface_RnD_425b4489.pdf"
@@ -287,176 +287,9 @@
                 translated into reliable, practical solutions.
               </p>
 
-              <!-- Interactive Profile Switcher (Experience / Education / Stack) -->
-              <div class="profile-tabs-wrapper" id="experience">
-                <div class="profile-tablist" role="tablist" aria-label="Background details">
-                  <button
-                    type="button"
-                    role="tab"
-                    id="tab-experience"
-                    aria-controls="panel-experience"
-                    aria-selected="true"
-                    class="profile-tab is-active"
-                  >
-                    Experience
-                  </button>
-                  <button
-                    type="button"
-                    role="tab"
-                    id="tab-education"
-                    aria-controls="panel-education"
-                    aria-selected="false"
-                    class="profile-tab"
-                  >
-                    Education
-                  </button>
-                  <button
-                    type="button"
-                    role="tab"
-                    id="tab-skills"
-                    aria-controls="panel-skills"
-                    aria-selected="false"
-                    class="profile-tab"
-                  >
-                    Technical Stack
-                  </button>
-                </div>
-
-                <!-- Tab Panel 1: Experience -->
-                <div
-                  id="panel-experience"
-                  role="tabpanel"
-                  aria-labelledby="tab-experience"
-                  class="profile-panel"
-                >
-                  <ul class="timeline-list">
-                    <li class="timeline-item">
-                      <div class="timeline-meta tabular-nums">Oct 2022 – Aug 2026</div>
-                      <div class="timeline-body">
-                        <h3>PhD Researcher &middot; NTNU, Trondheim</h3>
-                        <p>
-                          Developed four automated LWD–wireline depth-alignment
-                          approaches combining deep learning, signal processing,
-                          change-point detection, and dynamic programming.
-                          Collaborated with Aker BP under NTNU BRU21, delivering
-                          documented Docker-packaged code and an inspection web app.
-                        </p>
-                      </div>
-                    </li>
-                    <li class="timeline-item">
-                      <div class="timeline-meta tabular-nums">Jun – Dec 2021</div>
-                      <div class="timeline-body">
-                        <h3>Research Assistant &middot; OsloMet / Hospital Collaboration</h3>
-                        <p>
-                          Built a Python/OpenCV pipeline converting ~7,000 scanned
-                          ECG records into structured signal data with trace
-                          extraction, calibration, and visual QC—selecting a
-                          transparent deterministic method when limited training
-                          data made ML unreliable.
-                        </p>
-                      </div>
-                    </li>
-                    <li class="timeline-item">
-                      <div class="timeline-meta tabular-nums">Aug – Dec 2017</div>
-                      <div class="timeline-body">
-                        <h3>Teaching Assistant &middot; University of Stavanger</h3>
-                        <p>
-                          Led tutorials and laboratory sessions in thermodynamics
-                          and fluid dynamics; assessed student coursework.
-                        </p>
-                      </div>
-                    </li>
-                    <li class="timeline-item">
-                      <div class="timeline-meta tabular-nums">2010 – 2016</div>
-                      <div class="timeline-body">
-                        <h3>Head of Physics Department &middot; Himalayan WhiteHouse International College</h3>
-                        <p>
-                          Led ~15 teachers in Nepal, coordinating teaching
-                          schedules, examination standards, and performance reviews.
-                        </p>
-                      </div>
-                    </li>
-                    <li class="timeline-item">
-                      <div class="timeline-meta tabular-nums">Feb 2017 – Sep 2022</div>
-                      <div class="timeline-body">
-                        <h3>Shift Manager &middot; Burger King Norway (Stavanger &amp; Oslo S)</h3>
-                        <p>
-                          Coordinated shift staffing, stock ordering, and daily
-                          operational routines alongside university studies;
-                          completed management and ServSafe food-safety training.
-                        </p>
-                      </div>
-                    </li>
-                  </ul>
-                </div>
-
-                <!-- Tab Panel 2: Education -->
-                <div
-                  id="panel-education"
-                  role="tabpanel"
-                  aria-labelledby="tab-education"
-                  class="profile-panel"
-                  hidden
-                >
-                  <ul class="timeline-list">
-                    <li class="timeline-item">
-                      <div class="timeline-meta tabular-nums">2022 – 2026</div>
-                      <div class="timeline-body">
-                        <h3>PhD in Geosciences &middot; NTNU, Norway</h3>
-                        <p>Thesis: <em>Dynamic Depth Alignment of Wellbore Measurements Using Machine Learning</em></p>
-                      </div>
-                    </li>
-                    <li class="timeline-item">
-                      <div class="timeline-meta tabular-nums">2020 – 2022</div>
-                      <div class="timeline-body">
-                        <h3>MSc in Applied Computer &amp; IT (Data Science) &middot; OsloMet</h3>
-                        <p>Thesis: <em>Simultaneous Localization and Mapping (SLAM) Using Sonar for Autonomous Underwater Vehicle</em></p>
-                      </div>
-                    </li>
-                    <li class="timeline-item">
-                      <div class="timeline-meta tabular-nums">2016 – 2018</div>
-                      <div class="timeline-body">
-                        <h3>MSc in Physics &amp; Mathematics &middot; University of Stavanger</h3>
-                        <p>Thesis: <em>Lithiation of Silicon Carbide</em></p>
-                      </div>
-                    </li>
-                    <li class="timeline-item">
-                      <div class="timeline-meta tabular-nums">2006 – 2009</div>
-                      <div class="timeline-body">
-                        <h3>BSc in Physics &middot; Tribhuvan University, Nepal</h3>
-                        <p>Specialization in Solid State Physics, Quantum Physics, Nuclear Physics, Electronics, and Optics.</p>
-                      </div>
-                    </li>
-                  </ul>
-                </div>
-
-                <!-- Tab Panel 3: Technical Stack -->
-                <div
-                  id="panel-skills"
-                  role="tabpanel"
-                  aria-labelledby="tab-skills"
-                  class="profile-panel"
-                  hidden
-                >
-                  <dl class="stack-list">
-                    <div class="stack-row">
-                      <dt>Subsurface &amp; Energy</dt>
-                      <dd>Well-log analysis &middot; LWD &amp; wireline measurements &middot; Depth alignment &middot; Petrophysics &middot; Geological data interpretation &middot; Techlog</dd>
-                    </div>
-                    <div class="stack-row">
-                      <dt>Applied R&amp;D</dt>
-                      <dd>Technical problem definition &middot; Algorithm development &middot; Experimental design &middot; Benchmarking &middot; Unseen-data validation &middot; Failure-case analysis &middot; Research documentation</dd>
-                    </div>
-                    <div class="stack-row">
-                      <dt>Computational Tools</dt>
-                      <dd>Python &middot; TensorFlow &middot; scikit-learn &middot; Pandas &middot; NumPy &middot; SciPy &middot; OpenCV &middot; Docker &middot; Git &middot; Linux &middot; ROS &middot; SQL &middot; R &middot; HTML &middot; CSS &middot; Quantum ESPRESSO</dd>
-                    </div>
-                  </dl>
-                </div>
-              </div>
             </div>
 
-            <!-- Right Column: Structured At-a-Glance Facts -->
+            <!-- Right Column: Sticky At-a-Glance Facts & Research Themes -->
             <aside class="about-facts" aria-label="Key researcher facts">
               <h3 class="facts-heading">Researcher Snapshot</h3>
               <dl class="facts-table">
@@ -479,7 +312,7 @@
                 <div class="fact-row">
                   <dt>Publications</dt>
                   <dd>
-                    Peer-reviewed well-log ML papers (2025–2026) &middot;
+                    Peer-reviewed &amp; conference papers (2023–2026) &middot;
                     <a
                       href="https://scholar.google.com/citations?user=IOTF1esAAAAJ&hl=en"
                       target="_blank"
@@ -499,7 +332,186 @@
                   <dd>Category B</dd>
                 </div>
               </dl>
+
+              <div class="facts-themes">
+                <h4 class="facts-subheading">Key Research Areas</h4>
+                <ul class="facts-theme-list">
+                  <li>Automated well-log depth alignment</li>
+                  <li>Borehole image &amp; fracture detection</li>
+                  <li>Explainable ML &amp; sonic log prediction</li>
+                  <li>CCUS &amp; CO<sub>2</sub> storage analysis</li>
+                  <li>Reproducible scientific software</li>
+                </ul>
+              </div>
             </aside>
+          </div>
+
+          <!-- Full-Width Interactive Profile Switcher (Experience / Education / Stack) -->
+          <div class="profile-tabs-wrapper" id="experience">
+            <div class="profile-tablist" role="tablist" aria-label="Background details">
+              <button
+                type="button"
+                role="tab"
+                id="tab-experience"
+                aria-controls="panel-experience"
+                aria-selected="true"
+                class="profile-tab is-active"
+              >
+                Experience
+              </button>
+              <button
+                type="button"
+                role="tab"
+                id="tab-education"
+                aria-controls="panel-education"
+                aria-selected="false"
+                class="profile-tab"
+              >
+                Education
+              </button>
+              <button
+                type="button"
+                role="tab"
+                id="tab-skills"
+                aria-controls="panel-skills"
+                aria-selected="false"
+                class="profile-tab"
+              >
+                Technical Stack
+              </button>
+            </div>
+
+            <!-- Tab Panel 1: Experience -->
+            <div
+              id="panel-experience"
+              role="tabpanel"
+              aria-labelledby="tab-experience"
+              class="profile-panel"
+            >
+              <ul class="timeline-list">
+                <li class="timeline-item">
+                  <div class="timeline-meta tabular-nums">Oct 2022 – Aug 2026</div>
+                  <div class="timeline-body">
+                    <h3>PhD Researcher &middot; NTNU, Trondheim</h3>
+                    <p>
+                      Developed four automated LWD–wireline depth-alignment
+                      approaches combining deep learning, signal processing,
+                      change-point detection, and dynamic programming.
+                      Collaborated with Aker BP under NTNU BRU21, delivering
+                      documented Docker-packaged code and an inspection web app.
+                    </p>
+                  </div>
+                </li>
+                <li class="timeline-item">
+                  <div class="timeline-meta tabular-nums">Jun – Dec 2021</div>
+                  <div class="timeline-body">
+                    <h3>Research Assistant &middot; OsloMet / Hospital Collaboration</h3>
+                    <p>
+                      Built a Python/OpenCV pipeline converting ~7,000 scanned
+                      ECG records into structured signal data with trace
+                      extraction, calibration, and visual QC—selecting a
+                      transparent deterministic method when limited training
+                      data made ML unreliable.
+                    </p>
+                  </div>
+                </li>
+                <li class="timeline-item">
+                  <div class="timeline-meta tabular-nums">Aug – Dec 2017</div>
+                  <div class="timeline-body">
+                    <h3>Teaching Assistant &middot; University of Stavanger</h3>
+                    <p>
+                      Led tutorials and laboratory sessions in thermodynamics
+                      and fluid dynamics; assessed student coursework.
+                    </p>
+                  </div>
+                </li>
+                <li class="timeline-item">
+                  <div class="timeline-meta tabular-nums">2010 – 2016</div>
+                  <div class="timeline-body">
+                    <h3>Head of Physics Department &middot; Himalayan WhiteHouse International College</h3>
+                    <p>
+                      Led ~15 teachers in Nepal, coordinating teaching
+                      schedules, examination standards, and performance reviews.
+                    </p>
+                  </div>
+                </li>
+                <li class="timeline-item">
+                  <div class="timeline-meta tabular-nums">Feb 2017 – Sep 2022</div>
+                  <div class="timeline-body">
+                    <h3>Shift Manager &middot; Burger King Norway (Stavanger &amp; Oslo S)</h3>
+                    <p>
+                      Coordinated shift staffing, stock ordering, and daily
+                      operational routines alongside university studies;
+                      completed management and ServSafe food-safety training.
+                    </p>
+                  </div>
+                </li>
+              </ul>
+            </div>
+
+            <!-- Tab Panel 2: Education -->
+            <div
+              id="panel-education"
+              role="tabpanel"
+              aria-labelledby="tab-education"
+              class="profile-panel"
+              hidden
+            >
+              <ul class="timeline-list">
+                <li class="timeline-item">
+                  <div class="timeline-meta tabular-nums">2022 – 2026</div>
+                  <div class="timeline-body">
+                    <h3>PhD in Geosciences &middot; NTNU, Norway</h3>
+                    <p>Thesis: <em>Dynamic Depth Alignment of Wellbore Measurements Using Machine Learning</em></p>
+                  </div>
+                </li>
+                <li class="timeline-item">
+                  <div class="timeline-meta tabular-nums">2020 – 2022</div>
+                  <div class="timeline-body">
+                    <h3>MSc in Applied Computer &amp; IT (Data Science) &middot; OsloMet</h3>
+                    <p>Thesis: <em>Simultaneous Localization and Mapping (SLAM) Using Sonar for Autonomous Underwater Vehicle</em></p>
+                  </div>
+                </li>
+                <li class="timeline-item">
+                  <div class="timeline-meta tabular-nums">2016 – 2018</div>
+                  <div class="timeline-body">
+                    <h3>MSc in Physics &amp; Mathematics &middot; University of Stavanger</h3>
+                    <p>Thesis: <em>Lithiation of Silicon Carbide</em></p>
+                  </div>
+                </li>
+                <li class="timeline-item">
+                  <div class="timeline-meta tabular-nums">2006 – 2009</div>
+                  <div class="timeline-body">
+                    <h3>BSc in Physics &middot; Tribhuvan University, Nepal</h3>
+                    <p>Specialization in Solid State Physics, Quantum Physics, Nuclear Physics, Electronics, and Optics.</p>
+                  </div>
+                </li>
+              </ul>
+            </div>
+
+            <!-- Tab Panel 3: Technical Stack -->
+            <div
+              id="panel-skills"
+              role="tabpanel"
+              aria-labelledby="tab-skills"
+              class="profile-panel"
+              hidden
+            >
+              <dl class="stack-list stack-grid">
+                <div class="stack-row">
+                  <dt>Subsurface &amp; Energy</dt>
+                  <dd>Well-log analysis &middot; LWD &amp; wireline measurements &middot; Depth alignment &middot; Petrophysics &middot; Geological data interpretation &middot; Techlog</dd>
+                </div>
+                <div class="stack-row">
+                  <dt>Applied R&amp;D</dt>
+                  <dd>Technical problem definition &middot; Algorithm development &middot; Experimental design &middot; Benchmarking &middot; Unseen-data validation &middot; Failure-case analysis &middot; Research documentation</dd>
+                </div>
+                <div class="stack-row">
+                  <dt>Computational Tools</dt>
+                  <dd>Python &middot; TensorFlow &middot; scikit-learn &middot; Pandas &middot; NumPy &middot; SciPy &middot; OpenCV &middot; Docker &middot; Git &middot; Linux &middot; ROS &middot; SQL &middot; R &middot; HTML &middot; CSS &middot; Quantum ESPRESSO</dd>
+                </div>
+              </dl>
+            </div>
           </div>
         </div>
       </section>
@@ -649,6 +661,144 @@
               </div>
             </article>
           </div>
+        </div>
+      </section>
+
+      <!-- Selected Publications Section (from Google Scholar) -->
+      <section class="section section-surface" id="publications" aria-labelledby="publications-heading">
+        <div class="container">
+          <div class="publications-header">
+            <div class="section-header publications-section-header">
+              <p class="kicker">Peer-Reviewed Research &amp; Conferences</p>
+              <h2 id="publications-heading" class="section-title">Selected Publications</h2>
+            </div>
+
+            <div class="pub-controls">
+              <div class="segmented-control" role="group" aria-label="Filter publications">
+                <button type="button" class="segmented-btn is-active" data-pub-filter="all" aria-pressed="true">
+                  All
+                </button>
+                <button type="button" class="segmented-btn" data-pub-filter="journal" aria-pressed="false">
+                  Journals
+                </button>
+                <button type="button" class="segmented-btn" data-pub-filter="conference" aria-pressed="false">
+                  Conferences
+                </button>
+              </div>
+              <a
+                href="https://scholar.google.com/citations?user=IOTF1esAAAAJ&hl=en"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-outline btn-sm"
+              >
+                Full Google Scholar &nearr;
+              </a>
+            </div>
+          </div>
+
+          <ol class="pub-list" id="pub-list">
+            <li class="pub-item" data-pub-type="journal">
+              <span class="pub-year tabular-nums">2026</span>
+              <div class="pub-body">
+                <h3 class="pub-title">Attention-driven convolutional neural network for automated well log depth alignment</h3>
+                <p class="pub-meta">
+                  <span>Results in Engineering</span>
+                  <span aria-hidden="true">&middot;</span>
+                  <span>Journal Article</span>
+                </p>
+                <p class="pub-desc">
+                  Applies attention mechanisms within CNN architectures to resolve non-linear depth shifts and stretching between wellbore measurements.
+                </p>
+              </div>
+            </li>
+
+            <li class="pub-item" data-pub-type="journal">
+              <span class="pub-year tabular-nums">2026</span>
+              <div class="pub-body">
+                <h3 class="pub-title">Semi-automated bed boundary detection and log alignment using fast Walsh–Hadamard transform</h3>
+                <p class="pub-meta">
+                  <span>Frontiers in Earth Science</span>
+                  <span aria-hidden="true">&middot;</span>
+                  <span>Journal Article</span>
+                </p>
+                <p class="pub-desc">
+                  Introduces a Walsh Boundary Index (WBI) and monotonic piecewise-linear warping workflow for interpretable LWD-to-wireline depth alignment.
+                </p>
+              </div>
+            </li>
+
+            <li class="pub-item" data-pub-type="journal">
+              <span class="pub-year tabular-nums">2025</span>
+              <div class="pub-body">
+                <h3 class="pub-title">
+                  <a
+                    href="https://doi.org/10.3390/jmse14010066"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="pub-title-link"
+                  >
+                    Deep Hierarchical Graph Correlation: A Two-Stage Approach to Well-Log Alignment Using CNNs and Dynamic Programming
+                    <span aria-hidden="true">&nearr;</span>
+                  </a>
+                </h3>
+                <p class="pub-meta">
+                  <span>Journal of Marine Science and Engineering (JMSE)</span>
+                  <span aria-hidden="true">&middot;</span>
+                  <span>Journal Article</span>
+                  <span aria-hidden="true">&middot;</span>
+                  <span>DOI: 10.3390/jmse14010066</span>
+                </p>
+                <p class="pub-desc">
+                  Proposes the two-stage Deep Hierarchical Graph Correlator combining 1D CNN triplet-loss embeddings with constrained dynamic programming.
+                </p>
+              </div>
+            </li>
+
+            <li class="pub-item" data-pub-type="conference">
+              <span class="pub-year tabular-nums">2025</span>
+              <div class="pub-body">
+                <h3 class="pub-title">Automated Fracture Identification in Borehole Image Logs Using YOLO and PCA-Based Anomaly Detection</h3>
+                <p class="pub-meta">
+                  <span>Second EAGE Data Processing Workshop</span>
+                  <span aria-hidden="true">&middot;</span>
+                  <span>Conference Paper</span>
+                </p>
+                <p class="pub-desc">
+                  Hybrid computer-vision and multivariate framework pairing YOLO fracture detection in borehole resistivity images with PCA-based log anomaly detection.
+                </p>
+              </div>
+            </li>
+
+            <li class="pub-item" data-pub-type="conference">
+              <span class="pub-year tabular-nums">2025</span>
+              <div class="pub-body">
+                <h3 class="pub-title">Temporal Analysis of CO<sub>2</sub> Storage Behavior in the Illinois Basin–Decatur Project</h3>
+                <p class="pub-meta">
+                  <span>World CCUS Conference</span>
+                  <span aria-hidden="true">&middot;</span>
+                  <span>Conference Paper</span>
+                </p>
+                <p class="pub-desc">
+                  Evaluates long-term well-log measurements from the Decatur CCS1 injection well to analyze CO<sub>2</sub> trapping dynamics and spatial heterogeneity.
+                </p>
+              </div>
+            </li>
+
+            <li class="pub-item" data-pub-type="conference">
+              <span class="pub-year tabular-nums">2023</span>
+              <div class="pub-body">
+                <h3 class="pub-title">Dynamic depth alignment of well-bore measurements using machine learning</h3>
+                <p class="pub-meta">
+                  <span>EAGE</span>
+                  <span aria-hidden="true">&middot;</span>
+                  <span>Conference Paper</span>
+                </p>
+                <p class="pub-desc">
+                  Investigates machine learning strategies to automate dynamic depth matching across shifted wellbore logging runs.
+                </p>
+              </div>
+            </li>
+          </ol>
         </div>
       </section>
     </main>
@@ -873,6 +1023,6 @@
       </section>
     </div>
 
-    <script type="module" src="./src/main.js?v=7"></script>
+    <script type="module" src="./src/main.js?v=8"></script>
   </body>
 </html>

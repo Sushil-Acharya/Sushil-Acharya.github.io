@@ -330,13 +330,18 @@ const CV_KNOWLEDGE_BASE = [
   {
     id: 'publications',
     phrases: ['google scholar', 'peer reviewed', 'peer-reviewed', 'geohackathon', 'ml competitions'],
-    keywords: ['publication', 'publications', 'paper', 'papers', 'scholar', 'article', 'articles', 'publish', 'published', 'conference', 'hackathon', 'geohackathon', 'spe', 'pdda', 'competition', 'competitions'],
+    keywords: ['publication', 'publications', 'paper', 'papers', 'scholar', 'article', 'articles', 'publish', 'published', 'conference', 'hackathon', 'geohackathon', 'spe', 'pdda', 'competition', 'competitions', 'journal', 'frontiers', 'jmse', 'eage', 'ccus', 'co2', 'walsh'],
     answer:
-      'Sushil has peer-reviewed publications on machine-learning-based well-log alignment (2025–2026) and presented at technical conferences. He also participated in the SPE Europe Energy GeoHackathon (2024) and PDDA machine learning competitions.',
+      'Selected peer-reviewed and conference publications include: "Attention-driven convolutional neural network for automated well log depth alignment" (Results in Engineering, 2026), "Semi-automated bed boundary detection and log alignment using fast Walsh–Hadamard transform" (Frontiers in Earth Science, 2026), "Deep Hierarchical Graph Correlation" (JMSE, 2025), "Automated Fracture Identification in Borehole Image Logs Using YOLO and PCA-Based Anomaly Detection" (EAGE Workshop, 2025), and "Temporal Analysis of CO2 Storage Behavior in the Illinois Basin–Decatur Project" (World CCUS Conference, 2025).',
     links: [
       {
         label: 'Google Scholar Profile',
         href: 'https://scholar.google.com/citations?user=IOTF1esAAAAJ&hl=en',
+        external: true
+      },
+      {
+        label: 'JMSE Paper (DOI)',
+        href: 'https://doi.org/10.3390/jmse14010066',
         external: true
       }
     ]
@@ -556,10 +561,32 @@ function initChatbot() {
   });
 }
 
+function initPublicationFilters() {
+  const buttons = document.querySelectorAll('[data-pub-filter]');
+  const items = document.querySelectorAll('[data-pub-type]');
+  if (!buttons.length || !items.length) return;
+
+  buttons.forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const filter = btn.getAttribute('data-pub-filter') || 'all';
+      buttons.forEach((b) => {
+        const active = b === btn;
+        b.classList.toggle('is-active', active);
+        b.setAttribute('aria-pressed', String(active));
+      });
+      items.forEach((item) => {
+        const type = item.getAttribute('data-pub-type');
+        item.hidden = filter !== 'all' && type !== filter;
+      });
+    });
+  });
+}
+
 document.addEventListener('DOMContentLoaded', () => {
   initMobileMenu();
   initHeroWellLogToggle();
   initProfileTabs();
+  initPublicationFilters();
   initProjectModal();
   initCopyEmail();
   initActiveNavOnScroll();
